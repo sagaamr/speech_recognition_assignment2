@@ -1,0 +1,16 @@
+[2025-12-18 22:29:10] User: admin | Role: admin | LOGIN: User logged in successfully
+[2025-12-18 22:29:47] User: admin | Role: admin | LOGIN: User logged in successfully
+[2025-12-18 22:29:51] User: admin | Role: admin | VOICE_COMMAND: system time
+[2025-12-18 22:30:03] User: admin | Role: admin | VOICE_COMMAND: exit
+[2025-12-18 23:05:25] User: admin | Role: admin | LOGIN: User logged in successfully
+[2025-12-18 23:05:43] User: admin | Role: admin | VOICE_COMMAND: system time
+[2025-12-18 23:05:48] User: admin | Role: admin | VOICE_COMMAND: check status
+[2025-12-18 23:05:52] User: admin | Role: admin | VOICE_COMMAND: shutdown
+[2025-12-18 23:05:59] User: admin | Role: admin | VOICE_COMMAND: shutdown
+[2025-12-18 23:06:03] User: admin | Role: admin | VOICE_COMMAND: exit
+[2025-12-18 23:06:27] User: guest | Role: limited | LOGIN: User logged in successfully
+[2025-12-18 23:06:31] User: guest | Role: limited | VOICE_COMMAND: check status
+[2025-12-18 23:06:38] User: guest | Role: limited | VOICE_COMMAND: shut down
+[2025-12-18 23:06:38] User: guest | Role: limited | SECURITY_ALERT: Unauthorized Shutdown Attempt
+[2025-12-18 23:06:42] User: guest | Role: limited | VOICE_COMMAND: play music
+[2025-12-18 23:07:41] User: guest | Role: limited | VOICE_COMMAND: exit
